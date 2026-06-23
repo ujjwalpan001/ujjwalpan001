@@ -2,7 +2,7 @@
 
 <div align="center">
 
-✨ **ML Engineer** ✨  |  💻 **Backend Developer** 💻  |  🤖 **Data Scientist** 🤖
+✨ **AI/ML Engineer** ✨  |  💻 **Gen-AI & Agentic-AI Developer** 💻  |  🤖 **LLMs, RAG & Fine-Tuning** 🤖
 
 </div>
 
